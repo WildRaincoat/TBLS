@@ -1,0 +1,5 @@
+resource_list,escape_model,num_languages,spearman_resource_rank_vs_escape_rank,resource_source
+mGPT,mGPT,42,0.07381897739243173,mGPT_resource_order
+mT5,mT5,45,0.08050065876152833,mT5_resource_order
+XLM-R-tokens,XLM-R,44,-0.3396173228790163,XLM_R_CC100_tokens_order
+XLM-R-size,XLM-R,44,-0.562810529261636,XLM_R_CC100_size_order

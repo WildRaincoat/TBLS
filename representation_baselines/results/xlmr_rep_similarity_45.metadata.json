@@ -1,0 +1,268 @@
+{
+  "method": "REP",
+  "model": "xlm-roberta-large",
+  "dataset": "FLORES dev",
+  "flores_path": "revision/data/flores/flores_all_dev",
+  "language_set": "full45",
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Bulgarian",
+    "Polish",
+    "Greek",
+    "Lithuanian",
+    "Latvian",
+    "Hindi",
+    "Marathi",
+    "Bengali",
+    "Persian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Kazakh",
+    "Kyrgyz",
+    "Arabic",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Malayalam",
+    "Chinese",
+    "Burmese",
+    "Japanese",
+    "Korean",
+    "Thai",
+    "Mongolian",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "language_codes": [
+    "english",
+    "german",
+    "danish",
+    "swedish",
+    "afrikaans",
+    "french",
+    "italian",
+    "spanish",
+    "portuguese",
+    "romanian",
+    "russian",
+    "ukrainian",
+    "belarusian",
+    "bulgarian",
+    "polish",
+    "greek",
+    "lithuanian",
+    "latvian",
+    "hindi",
+    "marathi",
+    "bengali",
+    "persian",
+    "finnish",
+    "hungarian",
+    "estonian",
+    "turkish",
+    "azerbaijani",
+    "uzbek",
+    "kazakh",
+    "kyrgyz",
+    "arabic",
+    "indonesian",
+    "malay",
+    "javanese",
+    "malayalam",
+    "chinese",
+    "burmese",
+    "japanese",
+    "korean",
+    "thai",
+    "mongolian",
+    "vietnamese",
+    "swahili",
+    "yoruba",
+    "basque"
+  ],
+  "label_to_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Russian": [
+      "rus_Cyrl"
+    ],
+    "Ukrainian": [
+      "ukr_Cyrl"
+    ],
+    "Belarusian": [
+      "bel_Cyrl"
+    ],
+    "Bulgarian": [
+      "bul_Cyrl"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Greek": [
+      "ell_Grek"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Hindi": [
+      "hin_Deva"
+    ],
+    "Marathi": [
+      "mar_Deva"
+    ],
+    "Bengali": [
+      "ben_Beng"
+    ],
+    "Persian": [
+      "pes_Arab"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Kazakh": [
+      "kaz_Cyrl"
+    ],
+    "Kyrgyz": [
+      "kir_Cyrl"
+    ],
+    "Arabic": [
+      "arb_Arab"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Malayalam": [
+      "mal_Mlym"
+    ],
+    "Chinese": [
+      "zho_Hant",
+      "zho_Hans"
+    ],
+    "Burmese": [
+      "mya_Mymr"
+    ],
+    "Japanese": [
+      "jpn_Jpan"
+    ],
+    "Korean": [
+      "kor_Hang"
+    ],
+    "Thai": [
+      "tha_Thai"
+    ],
+    "Mongolian": [
+      "khk_Cyrl"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "pooling": "mean over non-padding tokens",
+  "similarity": "mean aligned sentence cosine similarity",
+  "num_sentences": 997,
+  "layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ]
+}

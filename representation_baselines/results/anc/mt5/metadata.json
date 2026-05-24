@@ -1,0 +1,507 @@
+{
+  "experiment": "exp4_anc_similarity",
+  "model_key": "mt5",
+  "model_display": "mT5-LARGE",
+  "hf_name": "google/mt5-large",
+  "model_kind": "seq2seq_decoder",
+  "representation_side": "decoder",
+  "dataset": "FLORES",
+  "flores_dir": "revision/data/flores",
+  "flores_split": "flores_all_dev",
+  "num_sentences": 997,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Bulgarian",
+    "Polish",
+    "Greek",
+    "Lithuanian",
+    "Latvian",
+    "Hindi",
+    "Marathi",
+    "Bengali",
+    "Persian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Kazakh",
+    "Kyrgyz",
+    "Arabic",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Malayalam",
+    "Chinese",
+    "Burmese",
+    "Japanese",
+    "Korean",
+    "Thai",
+    "Mongolian",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "label_to_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Russian": [
+      "rus_Cyrl"
+    ],
+    "Ukrainian": [
+      "ukr_Cyrl"
+    ],
+    "Belarusian": [
+      "bel_Cyrl"
+    ],
+    "Bulgarian": [
+      "bul_Cyrl"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Greek": [
+      "ell_Grek"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Hindi": [
+      "hin_Deva"
+    ],
+    "Marathi": [
+      "mar_Deva"
+    ],
+    "Bengali": [
+      "ben_Beng"
+    ],
+    "Persian": [
+      "pes_Arab"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Kazakh": [
+      "kaz_Cyrl"
+    ],
+    "Kyrgyz": [
+      "kir_Cyrl"
+    ],
+    "Arabic": [
+      "arb_Arab"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Malayalam": [
+      "mal_Mlym"
+    ],
+    "Chinese": [
+      "zho_Hant",
+      "zho_Hans"
+    ],
+    "Burmese": [
+      "mya_Mymr"
+    ],
+    "Japanese": [
+      "jpn_Jpan"
+    ],
+    "Korean": [
+      "kor_Hang"
+    ],
+    "Thai": [
+      "tha_Thai"
+    ],
+    "Mongolian": [
+      "khk_Cyrl"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "raw_columns": [
+    {
+      "language": "English",
+      "code": "eng_Latn",
+      "column": "sentence_eng_Latn",
+      "lang_index": 0
+    },
+    {
+      "language": "German",
+      "code": "deu_Latn",
+      "column": "sentence_deu_Latn",
+      "lang_index": 1
+    },
+    {
+      "language": "Danish",
+      "code": "dan_Latn",
+      "column": "sentence_dan_Latn",
+      "lang_index": 2
+    },
+    {
+      "language": "Swedish",
+      "code": "swe_Latn",
+      "column": "sentence_swe_Latn",
+      "lang_index": 3
+    },
+    {
+      "language": "Afrikaans",
+      "code": "afr_Latn",
+      "column": "sentence_afr_Latn",
+      "lang_index": 4
+    },
+    {
+      "language": "French",
+      "code": "fra_Latn",
+      "column": "sentence_fra_Latn",
+      "lang_index": 5
+    },
+    {
+      "language": "Italian",
+      "code": "ita_Latn",
+      "column": "sentence_ita_Latn",
+      "lang_index": 6
+    },
+    {
+      "language": "Spanish",
+      "code": "spa_Latn",
+      "column": "sentence_spa_Latn",
+      "lang_index": 7
+    },
+    {
+      "language": "Portuguese",
+      "code": "por_Latn",
+      "column": "sentence_por_Latn",
+      "lang_index": 8
+    },
+    {
+      "language": "Romanian",
+      "code": "ron_Latn",
+      "column": "sentence_ron_Latn",
+      "lang_index": 9
+    },
+    {
+      "language": "Russian",
+      "code": "rus_Cyrl",
+      "column": "sentence_rus_Cyrl",
+      "lang_index": 10
+    },
+    {
+      "language": "Ukrainian",
+      "code": "ukr_Cyrl",
+      "column": "sentence_ukr_Cyrl",
+      "lang_index": 11
+    },
+    {
+      "language": "Belarusian",
+      "code": "bel_Cyrl",
+      "column": "sentence_bel_Cyrl",
+      "lang_index": 12
+    },
+    {
+      "language": "Bulgarian",
+      "code": "bul_Cyrl",
+      "column": "sentence_bul_Cyrl",
+      "lang_index": 13
+    },
+    {
+      "language": "Polish",
+      "code": "pol_Latn",
+      "column": "sentence_pol_Latn",
+      "lang_index": 14
+    },
+    {
+      "language": "Greek",
+      "code": "ell_Grek",
+      "column": "sentence_ell_Grek",
+      "lang_index": 15
+    },
+    {
+      "language": "Lithuanian",
+      "code": "lit_Latn",
+      "column": "sentence_lit_Latn",
+      "lang_index": 16
+    },
+    {
+      "language": "Latvian",
+      "code": "lvs_Latn",
+      "column": "sentence_lvs_Latn",
+      "lang_index": 17
+    },
+    {
+      "language": "Hindi",
+      "code": "hin_Deva",
+      "column": "sentence_hin_Deva",
+      "lang_index": 18
+    },
+    {
+      "language": "Marathi",
+      "code": "mar_Deva",
+      "column": "sentence_mar_Deva",
+      "lang_index": 19
+    },
+    {
+      "language": "Bengali",
+      "code": "ben_Beng",
+      "column": "sentence_ben_Beng",
+      "lang_index": 20
+    },
+    {
+      "language": "Persian",
+      "code": "pes_Arab",
+      "column": "sentence_pes_Arab",
+      "lang_index": 21
+    },
+    {
+      "language": "Finnish",
+      "code": "fin_Latn",
+      "column": "sentence_fin_Latn",
+      "lang_index": 22
+    },
+    {
+      "language": "Hungarian",
+      "code": "hun_Latn",
+      "column": "sentence_hun_Latn",
+      "lang_index": 23
+    },
+    {
+      "language": "Estonian",
+      "code": "est_Latn",
+      "column": "sentence_est_Latn",
+      "lang_index": 24
+    },
+    {
+      "language": "Turkish",
+      "code": "tur_Latn",
+      "column": "sentence_tur_Latn",
+      "lang_index": 25
+    },
+    {
+      "language": "Azerbaijani",
+      "code": "azj_Latn",
+      "column": "sentence_azj_Latn",
+      "lang_index": 26
+    },
+    {
+      "language": "Uzbek",
+      "code": "uzn_Latn",
+      "column": "sentence_uzn_Latn",
+      "lang_index": 27
+    },
+    {
+      "language": "Kazakh",
+      "code": "kaz_Cyrl",
+      "column": "sentence_kaz_Cyrl",
+      "lang_index": 28
+    },
+    {
+      "language": "Kyrgyz",
+      "code": "kir_Cyrl",
+      "column": "sentence_kir_Cyrl",
+      "lang_index": 29
+    },
+    {
+      "language": "Arabic",
+      "code": "arb_Arab",
+      "column": "sentence_arb_Arab",
+      "lang_index": 30
+    },
+    {
+      "language": "Indonesian",
+      "code": "ind_Latn",
+      "column": "sentence_ind_Latn",
+      "lang_index": 31
+    },
+    {
+      "language": "Malay",
+      "code": "zsm_Latn",
+      "column": "sentence_zsm_Latn",
+      "lang_index": 32
+    },
+    {
+      "language": "Javanese",
+      "code": "jav_Latn",
+      "column": "sentence_jav_Latn",
+      "lang_index": 33
+    },
+    {
+      "language": "Malayalam",
+      "code": "mal_Mlym",
+      "column": "sentence_mal_Mlym",
+      "lang_index": 34
+    },
+    {
+      "language": "Chinese",
+      "code": "zho_Hant",
+      "column": "sentence_zho_Hant",
+      "lang_index": 35
+    },
+    {
+      "language": "Chinese",
+      "code": "zho_Hans",
+      "column": "sentence_zho_Hans",
+      "lang_index": 35
+    },
+    {
+      "language": "Burmese",
+      "code": "mya_Mymr",
+      "column": "sentence_mya_Mymr",
+      "lang_index": 36
+    },
+    {
+      "language": "Japanese",
+      "code": "jpn_Jpan",
+      "column": "sentence_jpn_Jpan",
+      "lang_index": 37
+    },
+    {
+      "language": "Korean",
+      "code": "kor_Hang",
+      "column": "sentence_kor_Hang",
+      "lang_index": 38
+    },
+    {
+      "language": "Thai",
+      "code": "tha_Thai",
+      "column": "sentence_tha_Thai",
+      "lang_index": 39
+    },
+    {
+      "language": "Mongolian",
+      "code": "khk_Cyrl",
+      "column": "sentence_khk_Cyrl",
+      "lang_index": 40
+    },
+    {
+      "language": "Vietnamese",
+      "code": "vie_Latn",
+      "column": "sentence_vie_Latn",
+      "lang_index": 41
+    },
+    {
+      "language": "Swahili",
+      "code": "swh_Latn",
+      "column": "sentence_swh_Latn",
+      "lang_index": 42
+    },
+    {
+      "language": "Yoruba",
+      "code": "yor_Latn",
+      "column": "sentence_yor_Latn",
+      "lang_index": 43
+    },
+    {
+      "language": "Basque",
+      "code": "eus_Latn",
+      "column": "sentence_eus_Latn",
+      "lang_index": 44
+    }
+  ],
+  "pooling": "mean over non-padding tokens",
+  "layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "hidden_dim": 1024,
+  "max_length": 256,
+  "sentence_chunk_size": 4,
+  "statistic": "Average Neuron-Wise Correlation (mean absolute Pearson correlation over hidden dimensions)",
+  "mT5_setting": "decoder hidden states only"
+}
